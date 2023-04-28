@@ -1,0 +1,91 @@
+* # Funções 
+
+* ## def juntar_linha(linha):
+
+Esta função percorre um <Dataframe> agrupando todas as linhas em uma única coluna 'Novo Nome coluna', separando cada célula da linha com uma " , " e retorna uma Nova coluna
+
+**Parâmetros esperados:**
+Dataframe_recebe['Novo Nome coluna'] = <Dataframe>.apply(juntar_linha, axis=1)
+
+* ## def procurar_arquivo_Unimed():
+
+Esta função executa um dialogo do sistema para seleção de arquivo, limitando a seleção do arquivo apenas aos formatos "xls" e "xlsx", ela recebe o arquivo com qualquer nome, e cria uma cópia deste arquivo na pasta %temp%, com um novo nome "Relatorio Unimed.xlsx",por padrão deve ser selecionada a planilha de relatórios extraída do site da unimed, se um formato de arquivo não aceito for selecionado, será exibido ao usuário uma mensagem de erro como exemplo abaixo:
+
+![image](https://user-images.githubusercontent.com/131995399/235213985-e10128bf-b902-41c7-a5eb-a4355cd15d07.png)
+
+Exemplo de caixa de seleção de arquivo que é aberta:
+
+![image](https://user-images.githubusercontent.com/131995399/235214190-1c9d365e-6ac9-40ea-a86c-467ae3611ea5.png)
+
+Se nenhum arquivo for selecionado será exibido uma mensagem de avivo como esta abaixo:
+
+![image](https://user-images.githubusercontent.com/131995399/235214534-163c86c5-a322-4d39-8f2a-0df971724bc9.png)
+
+
+* ## def procurar_arquivo_Netreport():
+
+Esta função executa um dialogo do sistema para seleção de arquivo, limitando a seleção do arquivo apenas aos formatos "xls" e "xlsx", ela recebe o arquivo com qualquer nome, e cria uma cópia deste arquivo na pasta %temp%, com um novo nome "Relatorio Netreport.xlsx",por padrão deve ser selecionada a planilha de relatórios extraída do site do Netreport, se um formato de arquivo não aceito for selecionado, será exibido ao usuário uma mensagem de erro como exemplo abaixo:
+
+![image](https://user-images.githubusercontent.com/131995399/235213985-e10128bf-b902-41c7-a5eb-a4355cd15d07.png)
+
+Exemplo de caixa de seleção de arquivo que é aberta:
+
+![image](https://user-images.githubusercontent.com/131995399/235214190-1c9d365e-6ac9-40ea-a86c-467ae3611ea5.png)
+
+Se nenhum arquivo for selecionado será exibido uma mensagem de avivo como esta abaixo:
+
+![image](https://user-images.githubusercontent.com/131995399/235214534-163c86c5-a322-4d39-8f2a-0df971724bc9.png)
+
+* ## def executar_comparacao(caixa_texto):
+
+Esta função executa todas as conversões e comparações entre as planilhas da Unimed e Netreport e exibe ta caixa de texto diretamente na janela do programa.
+
+Primeira operação que esta Função faz é checar se existe a planilha com o nome "Relatorio Unimed.xlsx" na pasta %temp%, se não for encontrado um erro será exibido .
+
+![image](https://user-images.githubusercontent.com/131995399/235215819-9f84edec-bc30-4b31-b867-337b35fcff64.png)
+
+Se o arquivo existir e estiver na pasta correta %temp, o programa executa as seguintes operações na Planilha de relatório da Unimed:
+
+_**Manipulando Planilha do relário do Unimed**_
+
+1. Recebe a Planilha "Relatório Unimed" e cria um novo Dataframe com esta planilha
+
+2. Cria uma cópia da coluna "Nome Beneficiário" 
+
+3. Renomeia esta coluna que contem a cópia da coluna "Nome Beneficiário"  com o nome "Matrícula"
+
+4. Renomeia a coluna "Nome Beneficiário"  para o nome   "Nome"
+
+5. Renomeia a coluna "Valor Item Lib. Pagto "  para o nome   "Valor"
+
+6. Renomeia a coluna "Cód. Item "  para o nome   "Cód.Serviço"
+
+7. Seleciona a Coluna 'Matrícula', e percorre toda a coluna apagando letras de "A-Z", "Ç" e "-" deixando apenas números
+
+8. Seleciona a Coluna 'Nome', e percorre toda a coluna apagando números de "0-9" e "-" deixando apenas Letras
+
+9. Seleciona a Coluna 'Guia', e percorre toda a coluna apagando "-" deixando apenas Números
+
+10. Organiza as colunas na seguinte ordem 'Nome', 'Guia', 'Matrícula', 'Cód.Serviço', 'Valor'
+
+11. Reseta o index do Dataframe
+
+12. Agrupa os pacientes pelo Nome e soma toda coluna "Valor"
+
+13. Cria uma nova coluna utilizando a função  "juntar_linha" agrupando todas as informações dos pacientes em uma única Linha
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
