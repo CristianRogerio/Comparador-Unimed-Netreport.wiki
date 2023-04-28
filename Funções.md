@@ -48,7 +48,8 @@ Se o arquivo existir e estiver na pasta correta %temp, o programa executa as seg
 
 _**Manipulando Planilha do relário do Unimed**_
 
-1. Recebe a Planilha "Relatório Unimed" e cria um novo Dataframe com esta planilha
+1. df = pd.read_excel(temp_path+'\\Relatorio Unimed.xlsx')
+Recebe a Planilha "Relatório Unimed" e cria um novo Dataframe com esta planilha 
 
 2. Cria uma cópia da coluna "Nome Beneficiário" 
 
@@ -73,6 +74,27 @@ _**Manipulando Planilha do relário do Unimed**_
 12. Agrupa os pacientes pelo Nome e soma toda coluna "Valor"
 
 13. Cria uma nova coluna utilizando a função  "juntar_linha" agrupando todas as informações dos pacientes em uma única Linha
+
+_**Manipulando Planilha do relário do Netreport**_
+
+Primeira operação que esta Função faz é checar se existe a planilha com o nome "Relatorio Netreport.xlsx" na pasta %temp%, se não for encontrado um erro será exibido :
+
+![image](https://user-images.githubusercontent.com/131995399/235221186-1fa65385-9dbb-434b-ac0f-6604dcc0588c.png)
+
+Se o arquivo existir e estiver na pasta correta %temp, o programa executa as seguintes operações na Planilha de Relatório da Netreport:
+
+1. Recebe a Planilha "Relatório Netreport" e cria um novo Dataframe com esta planilha
+
+2.Organiza o dataframe apagando 
+
+
+
+
+
+
+
+
+
 
 
 
