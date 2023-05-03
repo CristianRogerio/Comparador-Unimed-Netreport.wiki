@@ -83,9 +83,43 @@ Primeira operação que esta Função faz é checar se existe a planilha com o n
 
 Se o arquivo existir e estiver na pasta correta %temp, o programa executa as seguintes operações na Planilha de Relatório da Netreport:
 
-1. Recebe a Planilha "Relatório Netreport" e cria um novo Dataframe com esta planilha
+1. Recebe a Planilha "Relatório Netreport" e cria um novo Dataframe com esta planilha;
 
-2.Organiza o dataframe apagando 
+2. Organiza o data frame apagando as linhas que não são necessárias para a comparação;
+
+3. Renomeia as colunas que estavam com rotulo numérico para rótulo com nome corrigido;
+
+4. Organiza as colunas na seguinte ordem 'Nome', 'Guia', 'Matrícula', 'Cód.Serviço', 'Valor';
+
+5. Ordena a planilha em ordem alfabética A-Z e expande a seleção para todas as colunas;
+
+6. Reseta o index da planilha ;
+
+7. Converte os dados da coluna valor da coluna 'Valor' de 'string' para 'float';
+
+8. Agrupa todos os exames realizados por um mesmo paciente e soma o valor total;
+
+9. Cria uma nova coluna utilizando a função  "juntar_linha" agrupando todas as informações dos pacientes em uma única Linha
+
+10. Renomeia esta coluna para "Comparar"
+
+_**Cria uma nova Planilha com nome Inconsistências:**_
+
+1. Cria um novo Df que recebe a planilha com os nomes não encontrados chamada 'Inconsistência'
+
+2.Percorre a coluna dos nomes apagando caracteres [0-9],[,],[.] para que fique somente o nome do paciente
+
+3. Reseta o index do DF para começar do 1++
+
+Fim das operações entre as planilhas com o pandas...
+
+
+
+
+
+
+
+
 
 
 
