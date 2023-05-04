@@ -122,6 +122,11 @@ Quando esta função e realizada uma mensagem é apresentada na janela do progra
 ![image](https://user-images.githubusercontent.com/131995399/236262504-126289a5-9db7-45c2-acc6-72de6775b331.png)
 
 
+def deletar_arquivo():
+
+Esta função é responsável por deletar arquivos temporários que são gerados durante a utilização do programa, quando o programa é fechado a função é ativada e é realizado uma verificação na pasta de arquivos temporários do Windows, se algum dos arquivos que são criados durante o uso do programa ainda existir ele será deletado evitando assim que lixo seja criado durante o uso do programa.
+
+
 
 
 
