@@ -4,7 +4,7 @@
 
 Esta função percorre um <Dataframe> agrupando todas as linhas em uma única coluna 'Novo Nome coluna', separando cada célula da linha com uma " , " e retorna uma Nova coluna
 
-**Parâmetros esperados:**
+Os parâmetros esperados para a execução desta função:
 Dataframe_recebe['Novo Nome coluna'] = <Dataframe>.apply(juntar_linha, axis=1)
 
 * ## def procurar_arquivo_Unimed():
@@ -75,6 +75,8 @@ Recebe a Planilha "Relatório Unimed" e cria um novo Dataframe com esta planilha
 
 13. Cria uma nova coluna utilizando a função  "juntar_linha" agrupando todas as informações dos pacientes em uma única Linha
 
+Para mais detalhes consulte o Código fonte comentado...
+
 _**Manipulando Planilha do relário do Netreport**_
 
 Primeira operação que esta Função faz é checar se existe a planilha com o nome "Relatorio Netreport.xlsx" na pasta %temp%, se não for encontrado um erro será exibido :
@@ -103,6 +105,8 @@ Se o arquivo existir e estiver na pasta correta %temp, o programa executa as seg
 
 10. Renomeia esta coluna para "Comparar"
 
+Para mais detalhes consulte o Código fonte comentado...
+
 _**Cria uma nova Planilha com nome Inconsistências:**_
 
 1. Cria um novo Df que recebe a planilha com os nomes não encontrados chamada 'Inconsistência'
@@ -111,6 +115,7 @@ _**Cria uma nova Planilha com nome Inconsistências:**_
 
 3. Reseta o index do DF para começar do 1++
 
+Para mais detalhes consulte o Código fonte comentado...
 Fim das operações entre as planilhas com o pandas...
 
 
@@ -133,6 +138,28 @@ Esta função é responsável por deletar arquivos temporários que são gerados
 Esta função e responsável por bloquear a edição da caixa de texto que é exibida na janela do programa, evitando assim que os dados que são exibidos possam ser excluídos por engano durante o uso do programa.
 
 É utilizado como parâmetro um "event" e quando evento é requerido a função é ativada com um return "Break", basicamente o evento é o clique do usuário na caixa de texto e ação é o "Break"
+
+* ##  def exportar_resultado():
+
+Está função é responsável pela exportação do resultado da comparação, caso usuário deseje este relatório, um arquivo .xlsx pode ser gerado.
+O relatório só poderá ser exportado somente após a comparação ter sido realizada, caso usuário tente exportar sem realizar a comparação um erro será exibido na tela exemplo abaixo: 
+
+![image](https://user-images.githubusercontent.com/131995399/236269198-4a0bcb2d-439b-444e-91e3-28a94e51812b.png)
+
+Se a comparação for realizada com exito o botao "Exportar resultado" estara coma  cor verde:
+
+![image](https://user-images.githubusercontent.com/131995399/236269794-d99742b6-0d7f-42ea-9d6e-15d314adda6b.png)
+
+Ao clicar um Dialogo será iniciado, perguntando ao usúario aonde deseja salvar o arquivo, que é exportado no formato ".xlsx".
+
+![image](https://user-images.githubusercontent.com/131995399/236270036-ddac0a32-c8b3-4198-b655-9b73111dfc1f.png)
+
+Após a pasta ser escolhida e o usuário clicar em salvar, o arquivo será salvo e a pasta onde foi salvo será aberta com o arquivo selecionado, para fácil visualização.
+
+
+
+
+
 
 
 
