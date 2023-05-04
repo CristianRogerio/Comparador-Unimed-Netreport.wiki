@@ -115,9 +115,7 @@ Fim das operações entre as planilhas com o pandas...
 
 
 
-
-ddddd
-
+![Capturar](https://user-images.githubusercontent.com/131995399/236262309-cd052d0d-9dac-46ec-99cf-83acfb64691a.JPG)
 
 
 
