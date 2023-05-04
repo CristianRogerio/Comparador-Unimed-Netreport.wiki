@@ -122,9 +122,19 @@ Quando esta função e realizada uma mensagem é apresentada na janela do progra
 ![image](https://user-images.githubusercontent.com/131995399/236262504-126289a5-9db7-45c2-acc6-72de6775b331.png)
 
 
-def deletar_arquivo():
+* ## def deletar_arquivo():
 
 Esta função é responsável por deletar arquivos temporários que são gerados durante a utilização do programa, quando o programa é fechado a função é ativada e é realizado uma verificação na pasta de arquivos temporários do Windows, se algum dos arquivos que são criados durante o uso do programa ainda existir ele será deletado evitando assim que lixo seja criado durante o uso do programa.
+
+É utilizado como parametros, os caminhos dos arquivos, e é utilizada o os.remove, para que o arquivo seja excluído e o app.destroy para que a exibição dentro da caixa de texto do programa seja limpa.
+
+* ## def block_edit(event):
+
+Esta função e responsável por bloquear a edição da caixa de texto que é exibida na janela do programa, evitando assim que os dados que são exibidos possam ser excluídos por engano durante o uso do programa.
+
+É utilizado como parâmetro um "event" e quando evento é requerido a função é ativada com um return "Break", basicamente o evento é o clique do usuário na caixa de texto e ação é o "Break"
+
+
 
 
 
