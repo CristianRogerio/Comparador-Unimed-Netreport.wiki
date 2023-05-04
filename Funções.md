@@ -115,9 +115,15 @@ Fim das operações entre as planilhas com o pandas...
 
 
 * ## def limpar_comparacao():
-Esta função é responsável por apagar os arquivos que são armazenados na pasta %temp% para que seja possível realizar uma nova comparação dentro da janela do programa, quando esta função e realizada uma mensagem é apresentada na janela do programa como no exemplo abaixo :
+
+Esta função é responsável por apagar os arquivos que são armazenados na pasta %temp% para que seja possível realizar uma nova comparação dentro da janela do programa, ela faz uma verificação na pasta de arquivos temporários procurando pelos determinados arquivos "Inconsistencias.xlsx","Relatorio Netreport.xlsx" e "Relatorio Unimed.xlsx", se estes arquivos existirem dentro desta pasta serão excluídos utilizando "os.remove".
+Quando esta função e realizada uma mensagem é apresentada na janela do programa como no exemplo abaixo : 
  
 ![image](https://user-images.githubusercontent.com/131995399/236262504-126289a5-9db7-45c2-acc6-72de6775b331.png)
+
+
+
+
 
 
 
