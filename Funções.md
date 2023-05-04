@@ -115,6 +115,10 @@ _**Cria uma nova Planilha com nome Inconsistências:**_
 
 3. Reseta o index do DF para começar do 1++
 
+Caso a comparação não possa ser realizada, por seleção incorreta das planilhas um com janela é exibida com seguinte informação:
+
+![image](https://user-images.githubusercontent.com/131995399/236282371-99de0a0b-4f31-4fd5-8d05-ebfc29235fa2.png)
+
 Para mais detalhes consulte o Código fonte comentado...
 Fim das operações entre as planilhas com o pandas...
 
@@ -155,6 +159,42 @@ Ao clicar um Dialogo será iniciado, perguntando ao usúario aonde deseja salvar
 ![image](https://user-images.githubusercontent.com/131995399/236270036-ddac0a32-c8b3-4198-b655-9b73111dfc1f.png)
 
 Após a pasta ser escolhida e o usuário clicar em salvar, o arquivo será salvo e a pasta onde foi salvo será aberta com o arquivo selecionado, para fácil visualização.
+
+Esta função esta protegida com Try and Exept, qualquer erro uma mensagem será exibida na tela do usúario exemplo abaixo:
+
+![image](https://user-images.githubusercontent.com/131995399/236271032-ec7c18a5-e43f-45cf-9a4e-65486b64cd10.png)
+
+
+O parâmetro esperado, é que o arquivo com o nome "Inconsistencias.xlsx", tenha sido criado, ele é criado na para temporária do Windows, após a realização da comparação, se o arquivo existir a caixa de dialogo de exportação de arquivo executado por "filedialog.asksaveasfilename" poderá ser iniciada, com a ação do usuário ao clicar no botão "Exportar Resultado"
+
+* ## def reset_selection(event):
+
+_Esta função é responsável por permitir a seleção do texto na caixa de texto que é exibida na janela do programa, ainda não foi implementada no código fonte em futuras versões já estará disponível._
+
+* ## def selecionar_com_cor(event):
+
+_Esta função é responsável por permitir a seleção do texto na caixa de texto com uma cor personalizada , ainda não foi implementada, em futuras versões já estará disponível._
+
+* ## def pular_linha(coluna,linha):
+
+Esta função é responsável por aplicar um "Paragrafo" na Janela do programa que foi configurada com TKinter.
+
+empty_space recebe um texto vazio ""
+empty_space.config recebe a configuração de fonte e tamanho, cor de fundo e cor da letra.
+mpty_space.grid recebe a coluna e a linha aonde será aplicada o paragrafo.
+
+Esta função espera como parâmetro o numero da coluna e linha:
+Exemplo pular_linha(0,6).
+
+
+
+
+
+
+
+
+
+
 
 
 
